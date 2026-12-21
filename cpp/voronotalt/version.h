@@ -8,7 +8,7 @@ namespace voronotalt
 
 inline const std::string& version()
 {
-	static const std::string version_str="1.1.479";
+	static const std::string version_str="1.1.504";
 	return version_str;
 }
 

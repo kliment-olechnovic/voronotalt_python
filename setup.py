@@ -16,7 +16,7 @@ voronotalt_module = Extension(
 
 setup(
     name="voronotalt",
-    version="1.1.479",
+    version="1.1.504",
     description="Voronota-LT Python bindings via SWIG",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",

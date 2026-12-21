@@ -352,6 +352,7 @@ public:
 				sphere_label.chain_id=(ar.chainID.empty() ? default_chain_id : ar.chainID);
 				SphereLabeling::form_residue_id_string(ar.resSeq, ar.iCode, ar.resName, sphere_label.residue_id);
 				sphere_label.atom_name=(ar.name.empty() ? default_atom_name : ar.name);
+				sphere_label.element=ar.element;
 			}
 		}
 		if(group_and_expand_ids)
@@ -423,11 +424,6 @@ private:
 			{
 				groups[i]=it->second;
 			}
-		}
-
-		if(map_of_chains_to_groups.size()<2)
-		{
-			groups.clear();
 		}
 
 		return static_cast<int>(map_of_chains_to_groups.size());
