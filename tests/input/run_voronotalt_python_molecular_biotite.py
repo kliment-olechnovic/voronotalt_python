@@ -1,7 +1,7 @@
 import voronotalt
 import biotite.structure.io
 
-structure = biotite.structure.io.load_structure("./input/assembly_1ctf.cif")
+structure = biotite.structure.io.load_structure("./input/assembly_1ctf.cif", use_author_fields=True)
 
 mrt = voronotalt.MolecularRadicalTessellation.from_biotite_atoms(structure, include_heteroatoms=False)
 
